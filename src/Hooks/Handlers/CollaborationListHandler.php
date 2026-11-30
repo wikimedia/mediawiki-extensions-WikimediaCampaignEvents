@@ -98,6 +98,7 @@ class CollaborationListHandler implements CampaignEventsGetAllEventsTabsHook {
 			$this->logger->warning( "Error querying WikiProjects", [ 'exception' => $exception ] );
 			return $this->getErrorTemplate( $outputPage, $exception );
 		}
+		// Note that $wikiProjects may be empty here, e.g. if the user went past the last page
 
 		$navBuilder = $this->getNavigationBuilder( $outputPage, $offset, $limit, $direction, $wikiProjects );
 		$content = $showNav ? $navBuilder->getHtml() : "";
@@ -191,14 +192,15 @@ class CollaborationListHandler implements CampaignEventsGetAllEventsTabsHook {
 				WikiProjectFullLookup::invertDirection( $direction )
 			);
 		}
+		// If there are no WikiProjects in the current page, that means it's an extreme page in either direction.
 		if ( $direction === WikiProjectFullLookup::DIR_FORWARDS ) {
-			$isLastPage = !$this->wikiProjectLookup->hasWikiProjectsAfter(
+			$isLastPage = !$wikiProjects || !$this->wikiProjectLookup->hasWikiProjectsAfter(
 				array_key_last( $wikiProjects ),
 				$direction
 			);
 			$isFirstPage = !$hasMoreWikiProjectsInOppositeDirection;
 		} else {
-			$isFirstPage = !$this->wikiProjectLookup->hasWikiProjectsAfter(
+			$isFirstPage = !$wikiProjects || !$this->wikiProjectLookup->hasWikiProjectsAfter(
 				array_key_first( $wikiProjects ),
 				$direction
 			);
