@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"wikimediacampaignevents-rest-grant-id-edit-permission-denied": "No te si autorixà a canbiar l’ID de finanziamento par sto evento.",
+	"wikimediacampaignevents-rest-grant-id-edit-empty": "L’ID de finanziamento no’l poł èsar vodo.",
+	"wikimediacampaignevents-rest-grant-id-edit-invalid": "L’ID de finanziamento che te ga inserìo no’l xe vàłido.",
+	"wikimediacampaignevents-rest-grant-id-edit-api-error": "Fluxx no’l riva par deso a vałidar sto ID de finanziamento. Prova da novo fra calche menuto.",
+	"wikimediacampaignevents-rest-grant-id-get-permission-denied": "No te si autorixà a vardar l’ID de finanziamento de sto evento."
+}
