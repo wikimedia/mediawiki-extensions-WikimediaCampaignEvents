@@ -1,0 +1,25 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"wikimediacampaignevents-desc": "Fornise funsion speçìfeghe par Wikimedia a l’estension CampaignEvents.",
+	"wikimediacampaignevents-grant-id-input-label": "ID de finanziamento",
+	"wikimediacampaignevents-grant-id-input-placeholder": "par exenpio 1201-3302",
+	"wikimediacampaignevents-grant-id-input-help-message": "Se sto programa o evento el xe sostegnùo da un finanziamento de ła Wikimedia Foundation, inserisi l’ID de finanziamento, che te cati inte’l [https://wmf.fluxx.io/ portałe dei benefisiari (Fluxx)]. Inserisi i nùmari e i tratini de l’ID, ma mìa łe łétare. Par exenpio, se el to ID el xe G-1111-1111, inserisi 1111-1111.",
+	"wikimediacampaignevents-grant-id-invalid-error-message": "L’ID de finanziamento che te ga inserìo el par sbajà. Ricontroła l’ID inte’l [https://wmf.fluxx.io/ portałe dei benefisiari (Fluxx)] e inserìsiło da novo.",
+	"wikimediacampaignevents-grant-id-api-fails-error-message": "Ghe xe stà un problema ne’l vałidar el to ID de finanziamento. Te połi provar a inviar el moduło da novo fra calche menuto. Se el problema el continua, te połi inviar el moduło sensa ID de finanziamento e xontarlo dopo canbiando i detaji de l’evento.",
+	"wikimediacampaignevents-grant-id-event-details-label": "ID de finanziamento",
+	"wikimediacampaignevents-collaboration-list-title": "Łista de cołaborasion",
+	"wikimediacampaignevents-collaboration-list-no-events-title": "Nissun Wikiprojeto catà.",
+	"wikimediacampaignevents-collaboration-list-no-events-text": "No ghe xe Wikiprojeti in sta wiki.",
+	"wikimediacampaignevents-collaboration-list-header-text": "Descovri i Wikiprojeti: grupi de contribudori che łavora so argomenti, conpiti o àree speçìfeghe de ła wiki.",
+	"wikimediacampaignevents-collaboration-list-communities-tab-heading": "Comunità",
+	"wikimediacampaignevents-collaboration-list-api-error-title": "Eror",
+	"wikimediacampaignevents-collaboration-list-wdqs-api-error-text": "No podemo mostrar i Wikiprojeti par via de problemi de conesion co [https://wikitech.wikimedia.org/wiki/Wikidata_Query_Service Wikidata Query Service]. Prova da novo pì tardi.",
+	"wikimediacampaignevents-collaboration-list-wikidata-api-error-text": "No podemo mostrar łe informasion so’l Wikiprojeto par via de problemi de conesion co l’[https://www.mediawiki.org/wiki/Special:MyLanguage/Wikibase/API#What_is_the_Wikibase_API? API de Wikidata]. Prova da novo pì tardi.",
+	"wikimediacampaignevents-collaboration-list-wikidata-edit-label": "Canbia łe informasion de sta comunità so Wikidata.",
+	"page-collection-tracking-category": "Pàjine che include na racołta de pàjine",
+	"page-collection-tracking-category-desc": "Pàjine che contien un marcador &lt;page-collection&gt;"
+}
