@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-query+pagecollectionsmetadata-summary": "Recupera informasion so ła racołta de pàjine par el tìtoło fornìo.",
+	"apihelp-query+pagecollectionsmetadata-param-titles": "Na stringa co’l tìtoło de ła pàjina par cui recuperar łe informasion so ła racołta de pàjine.",
+	"apihelp-query+pagecollectionsmetadata-example-1": "Recupera łe informasion so ła racołta de pàjine definìa inte ła pàjina «TestCollection»"
+}
