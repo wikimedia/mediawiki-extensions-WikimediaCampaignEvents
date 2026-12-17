@@ -1,12 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"wikimediacampaignevents-grant-id-input-label": "گرانٹ آئی ڈی",
 	"wikimediacampaignevents-grant-id-event-details-label": "گرانٹ آئی ڈی",
 	"wikimediacampaignevents-collaboration-list-no-events-title": "کوئی وکی منصوبے کائنی لبھے۔",
 	"wikimediacampaignevents-collaboration-list-communities-tab-heading": "برادریاں",
-	"wikimediacampaignevents-collaboration-list-api-error-title": "خرابی"
+	"wikimediacampaignevents-collaboration-list-api-error-title": "خرابی",
+	"page-collection-tracking-category-desc": "او ورقے جنہاں وچ &lt;page-collection&gt; نشان ہے"
 }
