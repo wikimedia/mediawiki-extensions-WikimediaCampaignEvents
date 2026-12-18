@@ -5,10 +5,22 @@
 			"Tauqeerkhansurani"
 		]
 	},
+	"wikimediacampaignevents-desc": "CampaignEvents توسیع کیتے وکی میڈیا مخصوص خصوصیات ݙیندی ہے۔",
 	"wikimediacampaignevents-grant-id-input-label": "گرانٹ آئی ڈی",
+	"wikimediacampaignevents-grant-id-input-placeholder": "مثلاً 1201-3302",
+	"wikimediacampaignevents-grant-id-input-help-message": "جے ایہ پروگرام یا تقریب وکی میڈیا فاؤنڈیشن دی گرانٹ نال مدد یافتہ ہے، مہربانی کر کے اپݨی گرانٹ ID ݙیو، جیڑھی تساں [https://wmf.fluxx.io/ گرانٹی پورٹل (Fluxx)] وچ لبھ سڳدے ہو۔ مہربانی کر کے اپݨی گرانٹ ID دے نمبر تے ڈیش درج کرو، پر حرف شامل کائنی کرو۔ مثلاً، جے تہاݙی گرانٹ ID G-1111-1111 ہے، مہربانی کر کے 1111-1111 درج کرو۔",
+	"wikimediacampaignevents-grant-id-invalid-error-message": "جیڑھی گرانٹ ID تساں درج کیتی او غلط لڳدی ہے۔ مہربانی کر کے [https://wmf.fluxx.io/ گرانٹی پورٹل (Fluxx)] وچ اپݨی گرانٹ ID ولا چیک کرو تے ولا درج کرو۔",
+	"wikimediacampaignevents-grant-id-api-fails-error-message": "تہاݙی گرانٹ ID دی تصدیق وچ مسئلہ ہا۔ تساں کجھ منٹاں وچ فارم ولا جمع کرواݨ دی کوشش کر سڳدے ہو۔ جے مسئلہ رہندے، تساں گرانٹ ID دے بغیر وی فارم جمع کروا سڳدے ہو تے تقریب تفصیل ترمیم کر کے بعد وچ شامل کر سڳدے ہو۔",
 	"wikimediacampaignevents-grant-id-event-details-label": "گرانٹ آئی ڈی",
+	"wikimediacampaignevents-collaboration-list-title": "تعاون فہرست",
 	"wikimediacampaignevents-collaboration-list-no-events-title": "کوئی وکی منصوبے کائنی لبھے۔",
+	"wikimediacampaignevents-collaboration-list-no-events-text": "ایں وکی تے WikiProjects کائنی۔",
+	"wikimediacampaignevents-collaboration-list-header-text": "WikiProjects لبھو—تعاون کرݨ آلیاں دے گروہ جیڑھے خاص موضوعاں، کماں، یا وکی دے علاقیاں تے توجہ ݙیندن۔",
 	"wikimediacampaignevents-collaboration-list-communities-tab-heading": "برادریاں",
 	"wikimediacampaignevents-collaboration-list-api-error-title": "خرابی",
+	"wikimediacampaignevents-collaboration-list-wdqs-api-error-text": "اساں [https://wikitech.wikimedia.org/wiki/Wikidata_Query_Service Wikidata Query Service] نال کنکشن مسئلیاں دی وجہ توں WikiProjects کائنی ݙکھا سڳدے۔ مہربانی کر کے بعد وچ ولا کوشش کرو۔",
+	"wikimediacampaignevents-collaboration-list-wikidata-api-error-text": "اساں [https://www.mediawiki.org/wiki/Special:MyLanguage/Wikibase/API#What_is_the_Wikibase_API? Wikidata API] نال کنکشن مسئلیاں دی وجہ توں WikiProject معلومات کائنی ݙکھا سڳدے۔ مہربانی کر کے بعد وچ ولا کوشش کرو۔",
+	"wikimediacampaignevents-collaboration-list-wikidata-edit-label": "Wikidata وچ ایں کمیونٹی بارے معلومات ترمیم کرو۔",
+	"page-collection-tracking-category": "صفحات جیہڑے صفحہ مجموعہ شامل کریندن",
 	"page-collection-tracking-category-desc": "او ورقے جنہاں وچ &lt;page-collection&gt; نشان ہے"
 }
