@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wikimediacampaignevents-rest-grant-id-edit-permission-denied": "تہاکوں ایں تقریب دی گرانٹ ID تبدیل کرݨ دی اجازت کائنی۔",
+	"wikimediacampaignevents-rest-grant-id-edit-empty": "گرانٹ ID خالی کائنی تھی سڳدی۔",
+	"wikimediacampaignevents-rest-grant-id-edit-invalid": "جیڑھی گرانٹ ID تساں لکھی ہے او غلط ہے۔",
+	"wikimediacampaignevents-rest-grant-id-edit-api-error": "Fluxx ہن ایں گرانٹ ID دی تصدیق کائنی کر سڳدا۔ کجھ منٹاں بعد دوبارہ کوشش کرو۔",
+	"wikimediacampaignevents-rest-grant-id-get-permission-denied": "تہاکوں ایں تقریب دی گرانٹ ID ݙیکھݨ دی اجازت کائنی۔"
+}

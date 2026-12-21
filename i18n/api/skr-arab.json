@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+pagecollectionsmetadata-summary": "ݙتے عنوان کیتے صفحہ مجموعہ ڄاݨکاری گھنو۔",
+	"apihelp-query+pagecollectionsmetadata-param-titles": "اوں صفحے دا عنوان رکھیندی ہک سٹرنگ جیندے کیتے صفحہ مجموعہ ڄاݨکاری گھدی ویسی۔",
+	"apihelp-query+pagecollectionsmetadata-example-1": "صفحہ مجموعہ ڄاݨکاری گھنو، اوں مجموعے کیتے جیہڑا 'TestCollection' صفحے وچ متعین ہے"
+}
